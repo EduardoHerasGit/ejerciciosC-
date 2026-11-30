@@ -1,0 +1,31 @@
+<Window x:Class="Ejercicio8.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ejercicio8"
+        mc:Ignorable="d"
+        Title="Ejercicio 8 - Run y Span" Height="220" Width="520">
+    <TextBlock Margin="20"
+               TextWrapping="Wrap"
+               VerticalAlignment="Center"
+               FontSize="20">
+        <!-- Span: el formato común (azul) se aplica a todo lo que contiene -->
+        <Span Foreground="Blue">
+            <Run Text="Este es un "/>
+            <Run Foreground="Red" Text="ejemplo"/>
+            <Run Text=" de cómo "/>
+            <Run FontWeight="Bold" Foreground="Green" Text="Span"/>
+            <Run Text=" permite incluir diferentes elementos, como un "/>
+            <Hyperlink NavigateUri="https://www.microsoft.com"
+                       RequestNavigate="Hyperlink_RequestNavigate">
+                <Run Text="enlace"/>
+            </Hyperlink>
+            <Run Text="."/>
+        </Span>
+        <LineBreak/>
+        <!-- Run fuera del Span: cada Run solo da estilo a su propio texto -->
+        <Run FontStyle="Italic" Foreground="Purple" FontSize="16" Text="Run"/>
+        <Run Foreground="Black" FontSize="16" Text=" solo aplica estilos a su propio texto."/>
+    </TextBlock>
+</Window>

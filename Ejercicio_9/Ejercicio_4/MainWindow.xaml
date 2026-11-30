@@ -1,0 +1,23 @@
+<Window x:Class="Ejercicio4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ejercicio4"
+        mc:Ignorable="d"
+        Title="Ejercicio 4 - TextBlock" Height="250" Width="350">
+    <TextBlock Margin="10"
+               TextWrapping="Wrap"
+               Foreground="Red"
+               FontSize="14">
+        <Run Text="Esta primera línea es roja (color del TextBlock)."/>
+        <LineBreak/>
+        <Run Foreground="Blue" Text="Esta línea es azul."/>
+        <LineBreak/>
+        <Run Foreground="Green" Text="Esta línea es verde y tiene una palabra en "/><Bold><Run Foreground="Green" Text="negrita"/></Bold><Run Foreground="Green" Text="."/>
+        <LineBreak/>
+        <Run Foreground="DarkOrange" Text="Esta línea es naranja."/>
+        <LineBreak/>
+        <Run Foreground="Purple" Text="Y esta es morada. Con TextWrapping el texto no se corta."/>
+    </TextBlock>
+</Window>

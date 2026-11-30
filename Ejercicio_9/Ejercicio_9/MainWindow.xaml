@@ -1,0 +1,21 @@
+<Window x:Class="Ejercicio9.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ejercicio9"
+        mc:Ignorable="d"
+        Title="Ejercicio 9 - Label" Height="250" Width="400">
+    <!-- El Label contiene otros controles dentro de un StackPanel -->
+    <Label HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel>
+            <!-- Icono y texto alineados horizontalmente -->
+            <StackPanel Orientation="Horizontal">
+                <Image Source="Resources/icono.png" Width="32" Height="32" Margin="0,0,10,0"/>
+                <TextBlock Text="Información de contacto" FontSize="16" VerticalAlignment="Center"/>
+            </StackPanel>
+            <!-- Botón debajo -->
+            <Button Content="Contactar" Margin="0,10,0,0" Padding="10,5" Click="Button_Click"/>
+        </StackPanel>
+    </Label>
+</Window>
